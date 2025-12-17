@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammedhuzef Imtiyaz Tamboli | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">Huzef<span>Tamboli</span></div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Mohammedhuzef Imtiyaz Tamboli</span></h1>
+        <p>
+          I am an aspiring web developer and Java programmer. I enjoy building
+          responsive websites and strengthening my core CS subjects like DBMS,
+          TOC, and Computer Networks.
+        </p>
+
+        <!-- Social buttons -->
+        <div class="hero-buttons">
+          <a href="https://github.com/Mohammedhuzefimtiyaztamboli" target="_blank" class="btn">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/huzef-tamboli-7a2b87283" target="_blank" class="btn">
+            LinkedIn
+          </a>
+          <!-- Downloadable resume button -->
+          <a href="resume.pdf" class="btn" download>
+            Download Resume
+          </a>
+        </div>
+
+        <a href="#projects" class="btn">View My Projects</a>
+      </div>
+
+      <div class="hero-image">
+        <!-- Profile photo circle (will change on upload) -->
+        <div class="avatar-circle" id="avatar-circle">M</div>
+
+        <!-- Profile photo upload -->
+        <div class="profile-upload">
+          <label for="profile-input" class="upload-label">
+            Upload Profile Photo
+          </label>
+          <input type="file" id="profile-input" accept="image/*" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <p class="section-text">
+        I’m Mohammedhuzef Imtiyaz Tamboli, a student passionate about software
+        development. I work with HTML, CSS and Java to create clean web
+        interfaces and practical applications. I am also developing strong
+        fundamentals in DBMS, TOC and Computer Networks.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>HTML</h3><p>Semantic web structure</p></div>
+        <div class="skill-card"><h3>CSS</h3><p>Modern responsive layouts</p></div>
+        <div class="skill-card"><h3>Java</h3><p>Core Java and OOP</p></div>
+        <div class="skill-card"><h3>DBMS</h3><p>SQL and normalization basics</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+
+      <!-- Static (manual) projects -->
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Jewellery Store Website</h3>
+          <p>Static HTML & CSS store design.</p>
+          <a href="#" class="project-link">View</a>
+        </article>
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Single page responsive design.</p>
+          <a href="#" class="project-link">View</a>
+        </article>
+        <article class="project-card">
+          <h3>Java Mini Projects</h3>
+          <p>Console based programs.</p>
+          <a href="#" class="project-link">View</a>
+        </article>
+      </div>
+
+      <!-- Dynamic GitHub projects section -->
+      <div id="github-projects-section" class="github-section">
+        <h3 class="subheading">GitHub Repositories</h3>
+        <p class="section-text small-text">
+          Latest public repositories from my GitHub profile.
+        </p>
+        <div id="github-projects" class="projects-grid">
+          <!-- Cards will be injected here by script.js -->
+        </div>
+        <p id="github-error" class="error-text" style="display:none;">
+          Unable to load GitHub repositories right now.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Name:</strong> Mohammedhuzef Imtiyaz Tamboli</p>
+          <p><strong>Email:</strong> huzeftamboli392@gmail.com</p>
+          <p><strong>Phone:</strong> +91 9112828410</p>
+          <p><strong>Location:</strong> Maharashtra, India</p>
+
+          <p class="social-link">
+            <strong>GitHub:</strong>
+            <a href="https://github.com/Mohammedhuzefimtiyaztamboli" target="_blank">
+              github.com/Mohammedhuzefimtiyaztamboli
+            </a>
+          </p>
+
+          <p class="social-link">
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/huzef-tamboli-7a2b87283" target="_blank">
+              linkedin.com/in/huzef-tamboli-7a2b87283
+            </a>
+          </p>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 Mohammedhuzef Imtiyaz Tamboli</p>
+    </div>
+  </footer>
+
+</body>
+</html>
